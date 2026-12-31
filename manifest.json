@@ -1,8 +1,8 @@
 {
   "name": "The Money Files AI Studio",
   "short_name": "Money Files",
-  "start_url": "./index.html",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#09070f",
-  "theme_color": "#09070f"
+  "background_color": "#09080f",
+  "theme_color": "#09080f"
 }
