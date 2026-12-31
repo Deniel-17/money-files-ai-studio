@@ -1,0 +1,13 @@
+{
+  "channel_name": "The Money Files",
+  "language": "en",
+  "voice": "en-US-GuyNeural",
+  "feeds": [
+    "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "https://www.theguardian.com/business/rss",
+    "https://www.cnbc.com/id/10001147/device/rss/rss.html"
+  ],
+  "max_story_age_hours": 72,
+  "video_seconds": 36,
+  "pexels_per_page": 12
+}
