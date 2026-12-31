@@ -1,0 +1,9 @@
+{
+  "name": "The Money Files AI Studio",
+  "short_name": "Money Files",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09070f",
+  "theme_color": "#09070f",
+  "description": "A free-first workspace for creating business and money YouTube Shorts."
+}
